@@ -1,0 +1,30 @@
+# Field Configuration
+
+fields:
+  northern_valley:
+    name: "Northern Jordan Valley"
+    bounds: [35.4, 32.1, 35.8, 32.3]  # [min_lon, min_lat, max_lon, max_lat]
+    main_crops: ["tomatoes", "cucumbers", "peppers"]
+    water_source: "jordan_river"
+    soil_type: "clay_loam"
+    
+  central_valley:
+    name: "Central Jordan Valley"
+    bounds: [35.3, 31.8, 35.7, 32.0]
+    main_crops: ["citrus", "dates", "vegetables"]
+    water_source: "king_abdullah_canal"
+    soil_type: "sandy_loam"
+    
+  southern_valley:
+    name: "Southern Jordan Valley"
+    bounds: [35.2, 31.7, 35.6, 31.9]
+    main_crops: ["grains", "vegetables"]
+    water_source: "side_wadis"
+    soil_type: "loam"
+    
+  dead_sea_area:
+    name: "Dead Sea Area"
+    bounds: [35.3, 31.5, 35.7, 31.7]
+    main_crops: ["dates"]
+    water_source: "groundwater"
+    soil_type: "sandy"

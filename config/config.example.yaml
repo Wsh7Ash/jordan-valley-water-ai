@@ -1,0 +1,36 @@
+# Jordan Valley Water AI Configuration
+
+satellite:
+  sentinel_hub_client_id: "your_client_id"
+  sentinel_hub_client_secret: "your_client_secret"
+  download_path: "data/satellite/"
+  max_cloud_cover: 20  # percentage
+
+fields:
+  data_file: "data/field_boundaries/jordan_valley.geojson"
+  default_region: "northern_valley"
+  coordinate_system: "EPSG:32636"  # UTM Zone 36N
+
+irrigation:
+  default_method: "drip"
+  efficiency_target: 0.90
+  max_irrigation_per_hectare: 3000  # liters
+
+ml:
+  crop_model_path: "models/crop_classifier.pkl"
+  ndvi_model_path: "models/ndvi_predictor.pkl"
+  confidence_threshold: 0.8
+
+database:
+  url: "postgresql://user:pass@localhost/jordan_water"
+  retention_days: 365
+
+api:
+  host: "0.0.0.0"
+  port: 8000
+  debug: false
+
+web:
+  host: "0.0.0.0"
+  port: 5000
+  debug: false
